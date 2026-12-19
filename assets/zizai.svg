@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 244" role="img" aria-labelledby="title">
+  <title id="title">自在 Zizai · Windows</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".45"><stop stop-color="#102637"/><stop offset="1" stop-color="#115b64"/></linearGradient>
+    <linearGradient id="tide"><stop stop-color="#64e0c5"/><stop offset="1" stop-color="#ade8e1"/></linearGradient>
+    <clipPath id="card"><rect width="1080" height="244" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1080" height="244" fill="url(#sky)"/>
+    <circle cx="882" cy="89" r="54" fill="#ffdfac"/>
+    <path d="M385 244Q598 38 810 121T1100 85V244Z" fill="#246c75"/>
+    <path d="M420 244Q623 175 791 192T1130 113V244Z" fill="#69c6bb"/>
+    <path d="M442 244Q692 62 899 181T1140 169V244Z" fill="#174454"/>
+    <path d="M420 244Q610 94 836 208T1140 186V260H420Z" fill="#102f40"/>
+    <g fill="none" stroke="url(#tide)" stroke-linecap="round" stroke-width="8">
+      <path d="M60 106Q78 86 103 102T145 99M60 129Q78 109 103 125T145 122M60 152Q78 132 103 148T145 145"/>
+    </g>
+    <text x="184" y="137" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="66" font-weight="600" fill="#f2fffc">自在<tspan dx="22" font-family="Segoe UI, sans-serif" font-weight="400">Zizai</tspan></text>
+    <text x="189" y="178" font-size="16" font-family="Segoe UI, sans-serif" letter-spacing="3" fill="#9bdfd6">WINDOWS · DESKTOP + CLI</text>
+  </g>
+</svg>

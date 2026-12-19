@@ -1,0 +1,17 @@
+name: 提出建议
+description: 描述你想完成的事情
+labels: [enhancement]
+body:
+  - type: textarea
+    id: usecase
+    attributes:
+      label: 在什么场景里，哪一步最费力？
+      description: 请使用虚构示例，不要提交真实资料。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望自在怎样帮助你？
+    validations:
+      required: true

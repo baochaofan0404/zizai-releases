@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密报告安全问题
+    url: https://github.com/baochaofan0404/zizai-releases/security/advisories/new
+    about: 请勿在公开 Issue 中披露漏洞或私密信息。
+  - name: 查看发行记录
+    url: https://github.com/baochaofan0404/zizai-releases/releases
+    about: 查看已发布版本和更新说明。

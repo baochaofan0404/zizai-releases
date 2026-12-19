@@ -1,0 +1,18 @@
+# Public repository: only hand-reviewed documentation and support templates.
+/*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/docs/
+/docs/*
+!/docs/windows.md
+!/assets/
+/assets/*
+!/assets/zizai.svg
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/bug.yml
+!/.github/ISSUE_TEMPLATE/idea.yml
+!/.github/ISSUE_TEMPLATE/config.yml

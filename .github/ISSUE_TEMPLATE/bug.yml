@@ -1,0 +1,26 @@
+name: 报告故障
+description: 安装、启动、更新或使用时遇到问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 这里是公开页面。请勿粘贴完整日志、配置、密钥、对话或私人路径。安全问题请走私密报告。
+  - type: input
+    id: version
+    attributes:
+      label: 自在版本或下载文件名
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows 版本与使用入口（桌面或命令行）
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何用测试数据复现？
+      placeholder: 请列出操作步骤、期待结果和实际结果，错误提示只贴脱敏片段。
+    validations:
+      required: true
